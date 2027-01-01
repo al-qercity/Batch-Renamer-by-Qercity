@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Back stacked rounded file card (off-white) -->
+    <path
+        android:fillColor="#F5F5F2"
+        android:pathData="M33,24 L58,24 Q64,24 64,30 L64,63 Q64,69 58,69 L33,69 Q27,69 27,63 L27,30 Q27,24 33,24 Z" />
+
+    <!-- Subtle shadow lip under front card -->
+    <path
+        android:fillColor="#28111110"
+        android:pathData="M45,35 L73,35 Q79,35 79,41 L79,76 Q79,82 73,82 L45,82 Q39,82 39,76 L39,41 Q39,35 45,35 Z" />
+
+    <!-- Subtle minimal lines on exposed top-left corner of back card -->
+    <path
+        android:strokeColor="#B8B8AE"
+        android:strokeLineCap="round"
+        android:strokeWidth="2.8"
+        android:pathData="M34,34 L50,34 M34,42 L40,42" />
+
+    <!-- Front stacked rounded file card (vibrant warm yellow) -->
+    <path
+        android:fillColor="#FACC15"
+        android:strokeColor="#111110"
+        android:strokeWidth="2.4"
+        android:pathData="M47,36 L74,36 Q80,36 80,42 L80,76 Q80,82 74,82 L47,82 Q41,82 41,76 L41,42 Q41,36 47,36 Z" />
+
+    <!-- Bold black text cursor (I-beam) across the yellow card -->
+    <path
+        android:strokeColor="#111110"
+        android:strokeLineCap="round"
+        android:strokeWidth="4.2"
+        android:pathData="M53,46 L61,46 M57,46 L57,72 M53,72 L61,72" />
+
+    <!-- Small bold arrow showing change -->
+    <path
+        android:strokeColor="#111110"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:strokeWidth="3.6"
+        android:pathData="M64,59 L74,59 M69.5,54 L74.5,59 L69.5,64" />
+
+</vector>

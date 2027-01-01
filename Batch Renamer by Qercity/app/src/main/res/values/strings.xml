@@ -1,0 +1,86 @@
+<resources>
+    <string name="app_name">Batch Renamer by Qercity</string>
+    <string name="brand_title">Batch Renamer</string>
+    <string name="brand_subtitle">by Qercity</string>
+
+    <!-- Tabs -->
+    <string name="tab_rename">Rename</string>
+    <string name="tab_history">History</string>
+    <string name="tab_settings">Settings</string>
+
+    <!-- Actions -->
+    <string name="action_pick_folder">Pick Folder</string>
+    <string name="action_pick_files">Pick Files</string>
+    <string name="action_change_source">Change</string>
+    <string name="action_select_all">Select All</string>
+    <string name="action_deselect_all">Deselect</string>
+    <string name="action_include_subfolders">Include subfolders</string>
+    <string name="action_add_rule">Add rule</string>
+    <string name="action_presets">Presets</string>
+    <string name="action_save_preset">Save Preset</string>
+    <string name="action_apply">Apply</string>
+    <string name="action_rename">Rename</string>
+    <string name="action_rename_count">Rename %1$d files</string>
+    <string name="action_rename_one">Rename 1 file</string>
+    <string name="action_confirm_rename">Start Renaming</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_close">Close</string>
+    <string name="action_done">Done</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_save">Save</string>
+    <string name="action_undo">Undo Batch</string>
+    <string name="action_undo_last">Undo Last Batch</string>
+    <string name="action_clear_rules">Clear Rules</string>
+    <string name="action_clear_history">Clear History</string>
+    <string name="action_move_up">Move rule up</string>
+    <string name="action_move_down">Move rule down</string>
+    <string name="action_donate">Donate</string>
+    <string name="action_show_issues">Show Issues</string>
+    <string name="action_show_all">Show All</string>
+
+    <!-- Search & Sort -->
+    <string name="search_files_hint">Search files or new names…</string>
+    <string name="sort_name">Name</string>
+    <string name="sort_date">Date</string>
+    <string name="sort_size">Size</string>
+    <string name="sort_type">Type</string>
+    <string name="sort_ascending">Ascending</string>
+    <string name="sort_descending">Descending</string>
+
+    <!-- Empty states -->
+    <string name="empty_files_title">Ready to rename a batch</string>
+    <string name="empty_files_body">Pick a folder or select multiple files to start. Everything stays completely offline on your device.</string>
+    <string name="empty_folder_title">No files found</string>
+    <string name="empty_folder_body">Try turning on Include subfolders or picking another folder.</string>
+    <string name="empty_search_title">No matching files</string>
+    <string name="empty_search_body">Try a different search term or clear your filter.</string>
+    <string name="empty_history_title">No rename history yet</string>
+    <string name="empty_history_body">Completed batches will appear here so you can review changes or undo them safely.</string>
+    <string name="empty_presets_title">No saved presets</string>
+    <string name="empty_presets_body">Build a combination of rules and save it to reuse anytime.</string>
+
+    <!-- Rule Labels -->
+    <string name="rule_new_name">New Name</string>
+    <string name="rule_prefix">Prefix</string>
+    <string name="rule_suffix">Suffix</string>
+    <string name="rule_find_replace">Find &amp; Replace</string>
+    <string name="rule_auto_number">Numbering</string>
+    <string name="rule_case">Case</string>
+    <string name="rule_remove_chars">Remove Chars</string>
+    <string name="rule_trim_spaces">Trim Spaces</string>
+    <string name="rule_insert_date">Insert Date</string>
+    <string name="rule_extension">Extension</string>
+
+    <!-- Messages & Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_appearance">Appearance</string>
+    <string name="settings_dark_mode">Dark mode</string>
+    <string name="settings_dark_mode_desc">Switch between light and dark themes</string>
+    <string name="settings_about">About</string>
+    <string name="settings_version_label">Version</string>
+    <string name="settings_privacy_title">100% Offline &amp; Free</string>
+    <string name="settings_privacy_body">No internet permission, no ads, no accounts, no tracking, and no locked features. File access uses Android\'s built-in picker only.</string>
+    <string name="donate_no_browser">No browser app was found on this device to open the donation page.</string>
+    <string name="donate_url">https://www.paypal.com/donate/?hosted_button_id=DD3TQ9JF6B7EC</string>
+    <string name="logo_content_desc">Batch Renamer logo</string>
+</resources>
